@@ -1,27 +1,21 @@
->**Note**: Please **fork** this Udacity repository so you have a **remote** repository in **your** GitHub account. Then you can clone the remote repository to your local machine. Later, as a part of the project, you will push your changes to the remote repository in your GitHub account.
+Bike Share Analysis
+This project will provide analysis of bike share data in Chicago, NY City and Washington.
 
 
-# Project Title
+How to Use the Project
+- This project is dependent on pulling in .csv files for Chicago, NY city and Washington. Currently only NY city .csv file is available. 
+- To run this project, first install Python on your computer. Then, navigate to the project folder in your terminal and run bikeshare_starter.py using Python.
+- The program will prompt the user to input city, month and day as in example below; 
+Ex. "return city, month, day" 
+- Based on users input, the program will provide below information;
+    * The Most Frequent Times of Travel
+    * The Most Popular Stations and Trip
+    * Trip Duration
+    * User Stats
+    * The time duration related to above stats
+- At the end, the program will ask the user if they want to restart
 
-Describe what your project is about and what it does
 
-## Information about how to use your project
+Credits
+Acknowledgments: This project is based on the Bikeshare project provided by Udacity.
 
-This could include:
-
-- Step-by-step instructions for installing or setting up your project.
-- Any software dependencies that need to be installed.
-- Instructions and examples for how to use your project, including any helpful code snippets.
-- Common issues and troubleshooting tips
-
-## Contribution guidelines
-
-If you welcome contributions, provide guidelines on how others can contribute to your project.
-
-## Credits
-
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
-
-## Date created
-
-Include the date you created this project and README file.
